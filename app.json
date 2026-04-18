@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "GENG",
+    "slug": "geng",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1A1A2E"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.geng.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Bulunduğunuz ilçeye göre odaları görüntülemek için konum bilginize ihtiyacımız var.",
+        "NSLocationAlwaysUsageDescription": "Konum istikrarı skorunuzu hesaplamak için arka planda konum bilginize ihtiyacımız var."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#1A1A2E"
+      },
+      "package": "com.geng.app",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Konum istikrarı skorunuzu hesaplamak için konumunuza ihtiyacımız var."
+        }
+      ]
+    ]
+  }
+}
